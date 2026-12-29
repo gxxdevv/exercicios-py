@@ -1,4 +1,4 @@
-Exercício 01 — remaster do meu primeiro programa postado
+## Exercício 01 — **remaster do meu primeiro programa postado**
 
 # exercício 
 
